@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>F1 Telemetry Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>F1 TELEMETRY</h1>
+        <p id="connection-status">Connecting...</p>
+    </header>
+
+    <main>
+        <section class="track-section">
+    <h2>LIVE CIRCUIT MAP</h2>
+
+    <div id="track-container">
+        
+        <svg id="track-map" viewBox="0 0 800 500">
+
+    <path
+        id = "circuit-path"
+        d="
+        M 180 350
+        C 100 350, 90 250, 160 200
+        C 210 160, 270 180, 300 120
+        C 340 40, 450 50, 470 130
+        C 490 190, 420 230, 480 280
+        C 540 330, 650 300, 660 220
+        C 680 130, 590 90, 540 130
+        C 500 160, 520 220, 570 220
+        C 650 220, 730 300, 650 370
+        C 570 440, 400 390, 300 390
+        C 240 390, 220 350, 180 350
+        "
+        fill="none"
+        stroke="#e10600"
+        stroke-width="8"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+    />
+<circle id="VER-marker" cx="180" cy="350" r="10" fill="#3671C6"/>
+<circle id="NOR-marker" cx="300" cy="120" r="10" fill="#FF8000"/>
+<circle id="LEC-marker" cx="660" cy="220" r="10" fill="#E8002D"/>
+<text id="VER-label" fill="white" font-size="16">VER</text>
+<text id="NOR-label" fill="white" font-size="16">NOR</text>
+<text id="LEC-label" fill="white" font-size="16">LEC</text>
+</svg>
+    </div>
+</section>
+<section class="leaderboard-section">
+    <h2>LIVE LEADERBOARD</h2>
+
+    <div id="leaderboard">
+        <!-- Driver standings appear here -->
+    </div>
+</section>
+
+<section class="dashboard">
+    <h2>LIVE DRIVER DATA</h2>
+
+    <div id="driver-container"></div>
+</section>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

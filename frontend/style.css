@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #101014;
+    color: white;
+    font-family: Arial, sans-serif;
+    padding: 30px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #e10600;
+    padding-bottom: 20px;
+    margin-bottom: 35px;
+}
+
+header h1 {
+    font-size: 28px;
+    letter-spacing: 3px;
+}
+
+#connection-status {
+    color: #ffcc00;
+    font-size: 14px;
+}
+
+.dashboard h2 {
+    margin-bottom: 25px;
+    font-size: 18px;
+    letter-spacing: 2px;
+}
+
+#driver-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.driver-card {
+    background-color: #1c1c24;
+    border: 1px solid #33333d;
+    border-left: 4px solid #e10600;
+    border-radius: 8px;
+    padding: 25px;
+}
+
+.driver-name {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.driver-position {
+    color: #aaaaaa;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.driver-speed {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.driver-speed span {
+    font-size: 13px;
+    color: #aaaaaa;
+}
+
+
+.telemetry {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #383842;
+}
+
+.telemetry-item {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.telemetry-item span {
+    color: #999999;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.telemetry-item strong {
+    font-size: 22px;
+}
+
+#leaderboard {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 35px;
+}
+
+.leaderboard-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #1c1c24;
+    border: 1px solid #33333d;
+    border-radius: 6px;
+    padding: 16px 22px;
+}
+
+.leaderboard-driver {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.leaderboard-position {
+    color: #e10600;
+    font-weight: bold;
+    font-size: 20px;
+}
